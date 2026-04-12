@@ -34,7 +34,6 @@ function StatCard({ label, value, icon, color = '#60a5fa', sub }) {
   );
 }
 
-const priorityLabel = (p) => ({ 1: 'P1-Critical', 2: 'P2-High', 3: 'P3-Medium', 4: 'P4-Low', 5: 'P5-Routine' }[p] || `P${p}`);
 const severityBadge = (s) => ({ critical: 'badge-critical', high: 'badge-high', medium: 'badge-medium', low: 'badge-low' }[s] || '');
 const riskBadge = (r) => ({ severe: 'badge-critical', high: 'badge-high', moderate: 'badge-medium', low: 'badge-low', minimal: 'badge-minimal' }[r] || '');
 

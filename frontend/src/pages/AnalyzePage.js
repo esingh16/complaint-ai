@@ -15,7 +15,6 @@ export default function AnalyzePage() {
   const [error, setError] = useState('');
   const [demos, setDemos] = useState([]);
   const [health, setHealth] = useState(null);
-  const [activeTab, setActiveTab] = useState('single');
 
   useEffect(() => {
     checkHealth().then(setHealth).catch(() => {});
